@@ -72,6 +72,8 @@ SwiftLint를 관리하여 iOS 팀 내의 Coding Convention을 확립하기 위�
 
 - identifier_name : 변수명 등 id naming에 대한 제한(Default: min_length w/e: 3/2, max_length w/e: 40/60)<br/>
     → namming convention을 위해 사용한다.
+    - allowed_symbols: "_"<br/>
+        → 스네이크 케이스를 사용하기 위해 해당 문자 무시.
     - min_length: 2 <br/>
         → 최소 2글자 제한.
 <br/>
