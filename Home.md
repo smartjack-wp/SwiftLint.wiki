@@ -25,9 +25,6 @@ SwiftLint를 관리하여 iOS 팀 내의 Coding Convention을 확립하기 위�
 
 - force_cast
     - dequeReusable에서 Force Cast 예외적으로 사용하기 위함
-- type_body_length<br/>
-    → 적용해야하는 규칙.
-    - but, MypageViewController의 경우, class의 body가 508 length이다. 이것을 줄일 방법을 생각해보자
 - no_fallthrough_only
     - fallthrough만 사용하는 switch case 존재하므로 사용하지 않는다
 - private_over_fileprivate
@@ -64,6 +61,13 @@ SwiftLint를 관리하여 iOS 팀 내의 Coding Convention을 확립하기 위�
         → comment는 file length에서 제외한다.
     - warning: 1000
     - error: 1500
+<br/>
+
+- type_body_length: 타입 길이 제한(Default: warning: 200, error: 350)<br/>
+    → 타입의 정의가 무분별하게 길어지는것을 막기 위해 사용한다.<br/>
+       프로젝트의 특성 상 class의 길이가 길어지는 경우가 많으므로 configuration을 여유롭게 설정.
+    - warning: 500
+    - error: 650
 <br/>
 
 - identifier_name : 변수명 등 id naming에 대한 제한(Default: min_length w/e: 3/2, max_length w/e: 40/60)<br/>
