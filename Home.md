@@ -35,7 +35,7 @@ SwiftLint를 관리하여 iOS 팀 내의 Coding Convention을 확립하기 위�
 <br/><br/>
 
 ## Customized Rules
-- line_length : 라인의 글자 수 제한
+- line_length : 라인의 글자 수 제한 (Default: warning: 120, error: 200)
     - ignores_function_declarations: **true**<br/>
         → 함수 정의에 대해 lineLength를 적용하지 않음.
     - ignores_comments: **true**<br/>
@@ -43,21 +43,22 @@ SwiftLint를 관리하여 iOS 팀 내의 Coding Convention을 확립하기 위�
     - ignores_urls: **true**<br/>
         → url에 대해 lineLength를 적용하지 않음.
     - warning: 130
+    - error: 200
 <br/>
 
-- function_body_length: 함수 길이 제한<br/>
+- function_body_length: 함수 길이 제한(Default: warning: 40, error: 100)<br/>
     → 함수의 길이가 길어져 내용을 한번에 이해 하기 어려운 상황을 막기 위해 사용한다.
-    - warning: 300
-    - error: 500
+    - warning: 50
+    - error: 100
 <br/>
 
-- function_parameter_count: 함수의 매개변수 제한<br/>
+- function_parameter_count: 함수의 매개변수 제한(Default: warning: 5, error: 8)<br/>
     → 무분별한 매개변수 전달로 인해 함수의 복잡도를 증가시키는 상황을을 막기 위해 사용한다.
-    - warning: 6
+    - warning: 5
     - error: 8
 <br/>
 
-- file_length: 파일의 길이 제한<br/>
+- file_length: 파일의 길이 제한(Default: warning: 400, error: 1000)<br/>
     → 파일이 무분별하게 길어지는것을 막기 위해 사용한다.
     - ignore_comment_only_lines: **true**
         → comment는 file length에서 제외한다.
@@ -65,13 +66,13 @@ SwiftLint를 관리하여 iOS 팀 내의 Coding Convention을 확립하기 위�
     - error: 1500
 <br/>
 
-- identifier_name : 변수명 등 id naming에 대한 제한<br/>
+- identifier_name : 변수명 등 id naming에 대한 제한(Default: min_length w/e: 3/2, max_length w/e: 40/60)<br/>
     → namming convention을 위해 사용한다.
     - min_length: 2 <br/>
         → 최소 2글자 제한.
 <br/>
 
-- cyclomatic_complexity: 코드의 복잡도 제한<br/>
+- cyclomatic_complexity: 코드의 복잡도 제한(Default: warning: 10, error: 20 )<br/>
     → 코드가 복잡해져 이해하기 어려운 상황을 방지하기 위해 사용한다. control flow의 분기를 줄여 복잡도를 낮출 수 있다.
     - warning: 15
     - error: 25
