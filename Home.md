@@ -80,3 +80,11 @@ SwiftLint를 관리하여 iOS 팀 내의 Coding Convention을 확립하기 위�
     → 코드가 복잡해져 이해하기 어려운 상황을 방지하기 위해 사용한다. control flow의 분기를 줄여 복잡도를 낮출 수 있다.
     - warning: 15
     - error: 25
+<br/>
+
+- trailing_whitespace: 불필요한 whitespace 제한
+    - ignores_empty_lines: **true**<br/>
+        → lineSpace를 불필요한 whitespace로 인식하지 않도록 추가.
+    - ignores_comments: **true**<br/>
+        → comment의 whitespace를 인식하지 않도록 추가.
+<br/>
