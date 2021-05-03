@@ -42,6 +42,7 @@ let noWarning2 = NSNumber() as! Int // swiftlint:disable:this force_cast
 let noWarning3 = NSNumber() as! Int
 // swiftlint:disable:previous force_cast
 ```
+그래도 잘 이해가 되지 않는다면 자세한 설명은 [document원본](https://github.com/realm/SwiftLint/blob/master/README_KR.md#코드에서-룰-비활성화하기)을 참고하기 바란다.
 <br/><br/>
 
 ## opt_in_rules:
