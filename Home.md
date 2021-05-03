@@ -8,7 +8,7 @@ SwiftLint를 관리하여 iOS 팀 내의 Coding Convention을 확립하기 위�
 해당 문서는 각 규칙이 적용되어있는 이유를 명시한다.
 <br/><br/>
 
-## 명시적 예외처리
+## Explicit Exeptions
 코드 내부에서 예외적으로 규칙을 enable/disable 시켜야 하는 경우에는 다음 주석을 이용하며, 아래 예시를 참고한다.<br/>
 **// swiftlint[:enable||:disable] [:previous||:this||:next] [<rule>||[<rule1> <rule2> ...]]**
 <br/><br/>
