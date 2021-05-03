@@ -8,6 +8,42 @@ SwiftLint를 관리하여 iOS 팀 내의 Coding Convention을 확립하기 위�
 해당 문서는 각 규칙이 적용되어있는 이유를 명시한다.
 <br/><br/>
 
+## 명시적 예외처리
+코드 내부에서 예외적으로 규칙을 enable/disable 시켜야 하는 경우에는 다음 주석을 이용하며, 아래 예시를 참고한다.<br/>
+**// swiftlint[:enable||:disable] [:previous||:this||:next] [<rule>||[<rule1> <rule2> ...]]**
+<br/><br/>
+
+소스 파일에서 아래 형식의 주석을 사용하면 룰을 비활성화 할 수 있다.
+
+`// swiftlint:disable <룰1> [<룰2> <룰3>...]`
+
+비활성화된 룰은 해당 파일의 마지막까지 적용되거나, 활성화 주석이 나타날 때까지 적용된다.
+
+`// swiftlint:enable <룰1> [<룰2> <룰3>...]`
+
+예를 들면 다음과 같다.
+
+```swift
+// swiftlint:disable colon
+let noWarning :String = "" // 변수명 바로 뒤에 콜론이 위치하지 않는다고 경고가 뜨지 않는다.
+// swiftlint:enable colon
+let hasWarning :String = "" // 변수명 바로 뒤에 콜론이 위치해야 한다는 경고가 표시된다.
+```
+
+`disable`과 `enable` 명령 뒤에 `:previous`, `:this`, `:next`를 붙이면 각각 명령이 위치한 **이전 라인**, **현재 라인**, **다음 라인**만 룰이 적용되게 할 수 있다.
+
+예를 들면 다음과 같다.
+
+```swift
+// swiftlint:disable:next force_cast
+let noWarning = NSNumber() as! Int
+let hasWarning = NSNumber() as! Int
+let noWarning2 = NSNumber() as! Int // swiftlint:disable:this force_cast
+let noWarning3 = NSNumber() as! Int
+// swiftlint:disable:previous force_cast
+```
+<br/><br/>
+
 ## opt_in_rules:
 
 - enabled_rules → opt_in_rules 변경
